@@ -22,7 +22,7 @@ That last question matters more than how fast the supplier can answer an email. 
 
 This concrete test frames the real design problem of enterprise AI: **How close to dispatch can an organization accept a change and still deliver the right outcome on time, at the agreed cost, without breaking another promise?**
 
-Most enterprises are not yet organized around that question. In a U.S. Census Bureau working paper revised in October 2026 covering more than 117,000 employer firms, **64% of U.S. businesses using AI reported none of the organizational adjustments listed in the survey**; roughly 15% reported developing new workflows, and only about 10% reported any human task replacement. Linked survey and administrative records in Denmark tell a parallel story: Rapid workplace uptake and new oversight duties, yet earnings and recorded hours moved by less than 2% two years after generative AI arrived. In a September 2025 simulated-company benchmark (*TheAgentCompany*), the top standalone agent configuration tested finished 30.3% of tasks without human help.
+Most enterprises are not yet organized around that question. In a U.S. Census Bureau working paper revised in October 2026 covering more than 117,000 employer firms, **64% of U.S. businesses using AI reported none of the organizational adjustments listed in the survey**; roughly 15% reported developing new workflows, and only about 10% reported any human task replacement. Linked survey and administrative records in Denmark (revised March 2026) tell a parallel story: Rapid workplace uptake and new oversight duties, yet earnings and recorded hours moved by less than 2% across the first two years of generative AI adoption. Meanwhile, METR's *Time Horizon 1.1* data (updated September 2026) show frontier 50%-reliability task horizons reaching **5.7–17.4 hours** even as demanding 80% reliability cuts those horizons **4× to 10×** (to 0.9–3.1 hours), and Apache 2.0 open-weight models like Alibaba's December 2026 **Qwen4-35B-A3B** (35B total, 3B active, native 1M-token context) now run **self-hosted on commodity local hardware**.
 
 Against that empirical baseline, this monograph advances three arguments:
 
@@ -46,7 +46,7 @@ Against that empirical baseline, this monograph advances three arguments:
 
 | Path | Description |
 |---|---|
-| `designing-the-post-ai-enterprise.pdf` | Complete print-ready US Letter monograph with outline bookmarks, 13 sections, 5 embedded vector diagrams, 14 tables, 23 glossary terms, 26 verified references, and open-license/AI-assistance colophon. |
+| `designing-the-post-ai-enterprise.pdf` | Complete print-ready US Letter monograph with outline bookmarks, 13 sections, 5 embedded vector diagrams, 14 tables, 24 glossary terms, 30 verified references, and open-license/AI-assistance colophon. |
 | `designing-the-post-ai-enterprise.md` | Full canonical Markdown source text of the monograph. |
 | `assets/diagrams/fig1-textile-evolution.svg` | Figure 1: Four stages of factory power distribution mapped to enterprise operating models. |
 | `assets/diagrams/fig2-decision-loop.svg` | Figure 2: Linear request pipelines contrasted with a six-step closed-loop reconciliation cycle. |
