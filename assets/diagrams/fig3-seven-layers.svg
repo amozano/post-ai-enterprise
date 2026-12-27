@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-labelledby="fig3-title fig3-desc">
+  <title id="fig3-title">Figure 3: Seven Layers of Enterprise Responsibility</title>
+  <desc id="fig3-desc">Architecture diagram showing five core operational responsibility layers (Intent and Purpose, Current Model of Reality, Institutional Memory, Distributed Intelligence, Programmable Execution Capabilities) flanked by Human Governance and Renewal (Layer 7) and Trust, Verification, and Accountability (Layer 6).</desc>
+
+  <rect x="0" y="0" width="920" height="460" rx="12" fill="#FAF8F4" stroke="#E2DCD2" stroke-width="1.2"/>
+  <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A8401E" letter-spacing="0.06em">FIGURE 3 · SEVEN LAYERS OF RESPONSIBILITY</text>
+  <text x="24" y="52" font-family="Georgia, 'Iowan Old Style', serif" font-size="17.5" font-weight="700" fill="#191918">Duties of an Obligation-Driven Enterprise (Not Product Silos)</text>
+
+  <!-- Left vertical column: Layer 7 -->
+  <g transform="translate(20, 74)">
+    <rect x="0" y="0" width="152" height="362" rx="8" fill="#1E3A5F"/>
+    <text x="76" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#A9C4DC" letter-spacing="0.06em">LAYER 7</text>
+    <text x="76" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Human Governance</text>
+    <text x="76" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#FFFFFF">&amp; Renewal</text>
+    <line x1="16" y1="84" x2="136" y2="84" stroke="#3B5D84" stroke-width="1"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.4" fill="#E8F0F7">
+      <text x="14" y="109">• Purpose &amp; values</text>
+      <text x="14" y="131">• Legitimate authority</text>
+      <text x="14" y="153">• Novel judgment</text>
+      <text x="14" y="175">• Contested priorities</text>
+      <text x="14" y="197">• Legal accountability</text>
+      <text x="14" y="219">• Policy sign-off</text>
+      <text x="14" y="241">• Challenging goals</text>
+    </g>
+    <rect x="12" y="294" width="128" height="52" rx="6" fill="#142944"/>
+    <text x="76" y="316" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#E8F0F7">Systems propose;</text>
+    <text x="76" y="333" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#E8F0F7">humans govern.</text>
+  </g>
+
+  <!-- Center stack: Layers 1-5 -->
+  <g transform="translate(186, 74)" font-family="-apple-system, BlinkMacSystemFont, sans-serif">
+    <!-- Layer 1 -->
+    <rect x="0" y="0" width="548" height="62" rx="7" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.3"/>
+    <rect x="0" y="0" width="82" height="62" rx="7" fill="#EDF3F7"/>
+    <rect x="74" y="0" width="8" height="62" fill="#EDF3F7"/>
+    <text x="41" y="26" text-anchor="middle" font-size="9.5" font-weight="700" fill="#45627D">LAYER 1</text>
+    <text x="41" y="44" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A5F">Intent</text>
+    <text x="98" y="25" font-size="12.5" font-weight="700" fill="#191918">Intent and Purpose</text>
+    <text x="98" y="45" font-size="10" fill="#524E49">Customer promises, budget ceilings, ethical &amp; legal limits, explicit trade-offs</text>
+
+    <!-- Layer 2 -->
+    <rect x="0" y="75" width="548" height="62" rx="7" fill="#FFFFFF" stroke="#D8D2C7" stroke-width="1.2"/>
+    <rect x="0" y="75" width="82" height="62" rx="7" fill="#F2EEE7"/>
+    <rect x="74" y="75" width="8" height="62" fill="#F2EEE7"/>
+    <text x="41" y="101" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6E6962">LAYER 2</text>
+    <text x="41" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#191918">Reality</text>
+    <text x="98" y="100" font-size="12.5" font-weight="700" fill="#191918">Current Model of Reality</text>
+    <text x="98" y="120" font-size="10" fill="#524E49">Assets, rosters, capacity &amp; stock, tagged with source, owner, age &amp; confidence</text>
+
+    <!-- Layer 3 -->
+    <rect x="0" y="150" width="548" height="62" rx="7" fill="#FFFFFF" stroke="#D8D2C7" stroke-width="1.2"/>
+    <rect x="0" y="150" width="82" height="62" rx="7" fill="#F2EEE7"/>
+    <rect x="74" y="150" width="8" height="62" fill="#F2EEE7"/>
+    <text x="41" y="176" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6E6962">LAYER 3</text>
+    <text x="41" y="194" text-anchor="middle" font-size="11.5" font-weight="700" fill="#191918">Memory</text>
+    <text x="98" y="175" font-size="12.5" font-weight="700" fill="#191918">Institutional Memory</text>
+    <text x="98" y="195" font-size="10" fill="#524E49">Decision rationale, rejected options, founding assumptions, outcomes &amp; correction rights</text>
+
+    <!-- Layer 4 -->
+    <rect x="0" y="225" width="548" height="62" rx="7" fill="#FFFFFF" stroke="#A8401E" stroke-width="1.3"/>
+    <rect x="0" y="225" width="82" height="62" rx="7" fill="#FBECE6"/>
+    <rect x="74" y="225" width="8" height="62" fill="#FBECE6"/>
+    <text x="41" y="251" text-anchor="middle" font-size="9.5" font-weight="700" fill="#A8401E">LAYER 4</text>
+    <text x="41" y="269" text-anchor="middle" font-size="11.2" font-weight="700" fill="#8A3215">Planning</text>
+    <text x="98" y="250" font-size="12.5" font-weight="700" fill="#191918">Distributed Intelligence</text>
+    <text x="98" y="270" font-size="10" fill="#524E49">Arithmetic &amp; schedulers for routine logic; models for ambiguity; people for trade-offs</text>
+
+    <!-- Layer 5 -->
+    <rect x="0" y="300" width="548" height="62" rx="7" fill="#FFFFFF" stroke="#D8D2C7" stroke-width="1.2"/>
+    <rect x="0" y="300" width="82" height="62" rx="7" fill="#F2EEE7"/>
+    <rect x="74" y="300" width="8" height="62" fill="#F2EEE7"/>
+    <text x="41" y="326" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6E6962">LAYER 5</text>
+    <text x="41" y="344" text-anchor="middle" font-size="11.2" font-weight="700" fill="#191918">Execution</text>
+    <text x="98" y="325" font-size="12.5" font-weight="700" fill="#191918">Programmable Execution Capabilities</text>
+    <text x="98" y="345" font-size="10" fill="#524E49">Typed, idempotent, reversible actions with TTL leases, cost &amp; audit; screens for oversight</text>
+  </g>
+
+  <!-- Right vertical column: Layer 6 -->
+  <g transform="translate(748, 74)">
+    <rect x="0" y="0" width="152" height="362" rx="8" fill="#A8401E"/>
+    <text x="76" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#F7CFC1" letter-spacing="0.06em">LAYER 6</text>
+    <text x="76" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Trust, Verification</text>
+    <text x="76" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#FFFFFF">&amp; Accountability</text>
+    <line x1="16" y1="84" x2="136" y2="84" stroke="#C96A4B" stroke-width="1"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10.4" fill="#FFF4F0">
+      <text x="14" y="109">• Scoped authority</text>
+      <text x="14" y="131">• Hard spend caps</text>
+      <text x="14" y="153">• Separation of duties</text>
+      <text x="14" y="175">• Tamper-evident logs</text>
+      <text x="14" y="197">• Reversible by default</text>
+      <text x="14" y="219">• Appeal channels</text>
+      <text x="14" y="241">• Stop controls</text>
+      <text x="14" y="263">• Independent recovery</text>
+    </g>
+    <rect x="12" y="294" width="128" height="52" rx="6" fill="#7D2B10"/>
+    <text x="76" y="316" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#FFF4F0">Claimed completion</text>
+    <text x="76" y="333" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#FFF4F0">is never proof.</text>
+  </g>
+</svg>

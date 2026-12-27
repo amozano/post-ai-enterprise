@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-labelledby="fig5-title fig5-desc">
+  <title id="fig5-title">Figure 5: Six-Level Graduated Autonomy Ladder (Author's Scale)</title>
+  <desc id="fig5-desc">Six ascending levels of delegated authority from Level 0 (Observe and Explain) to Level 5 (Coordinate Multiple Outcomes), explicitly distinguishing the author's operational scale from the four functions of the NIST AI Risk Management Framework and highlighting the shadow-trial and rollback promotion gate between Level 2 and Level 3.</desc>
+
+  <rect x="0" y="0" width="920" height="330" rx="12" fill="#FAF8F4" stroke="#E2DCD2" stroke-width="1.2"/>
+  <text x="26" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#A8401E" letter-spacing="0.06em">FIGURE 5 · GRADUATED AUTONOMY (AUTHOR'S OPERATIONAL SCALE)</text>
+  <text x="26" y="52" font-family="Georgia, 'Iowan Old Style', serif" font-size="17.5" font-weight="700" fill="#191918">Authority Earned One Action and One Domain at a Time</text>
+
+  <!-- 6 stepped columns -->
+  <g font-family="-apple-system, BlinkMacSystemFont, sans-serif">
+    <!-- L0 -->
+    <rect x="26" y="196" width="134" height="78" rx="6" fill="#F2EEE7" stroke="#CBC4B8" stroke-width="1.2"/>
+    <text x="38" y="216" font-size="10.2" font-weight="700" fill="#524E49">LEVEL 0</text>
+    <text x="38" y="234" font-size="11.5" font-weight="700" fill="#191918">Observe &amp;</text>
+    <text x="38" y="249" font-size="11.5" font-weight="700" fill="#191918">Explain</text>
+    <text x="38" y="266" font-size="9.2" fill="#6E6962">Read-only · cited</text>
+
+    <!-- L1 -->
+    <rect x="172" y="174" width="134" height="100" rx="6" fill="#EDF3F7" stroke="#9EB4C8" stroke-width="1.2"/>
+    <text x="184" y="194" font-size="10.2" font-weight="700" fill="#45627D">LEVEL 1</text>
+    <text x="184" y="212" font-size="11.5" font-weight="700" fill="#1E3A5F">Recommend</text>
+    <text x="184" y="227" font-size="11.5" font-weight="700" fill="#1E3A5F">Actions</text>
+    <text x="184" y="250" font-size="9.4" fill="#45627D">Human initiates</text>
+    <text x="184" y="263" font-size="9.4" fill="#45627D">&amp; executes</text>
+
+    <!-- L2 -->
+    <rect x="318" y="152" width="134" height="122" rx="6" fill="#DEE9F2" stroke="#6B87A2" stroke-width="1.2"/>
+    <text x="330" y="172" font-size="10.2" font-weight="700" fill="#1E3A5F">LEVEL 2</text>
+    <text x="330" y="190" font-size="11.5" font-weight="700" fill="#1E3A5F">Prepare for</text>
+    <text x="330" y="205" font-size="11.5" font-weight="700" fill="#1E3A5F">Approval</text>
+    <text x="330" y="230" font-size="9.4" fill="#35516E">Cost/impact preview;</text>
+    <text x="330" y="244" font-size="9.4" fill="#35516E">explicit human</text>
+    <text x="330" y="258" font-size="9.4" fill="#35516E">sign-off required</text>
+
+    <!-- Promotion Gate divider between L2 and L3 -->
+    <line x1="458" y1="82" x2="458" y2="278" stroke="#A8401E" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <rect x="366" y="74" width="186" height="32" rx="5" fill="#FEF6E4" stroke="#B47B19" stroke-width="1.1"/>
+    <text x="459" y="88" text-anchor="middle" font-size="9.2" font-weight="700" fill="#7C4F08">PROMOTION GATE (L2 → L3)</text>
+    <text x="459" y="100" text-anchor="middle" font-size="8.6" fill="#7C4F08">Shadow trial + isolated rollback test</text>
+
+    <!-- L3 -->
+    <rect x="464" y="130" width="134" height="144" rx="6" fill="#FBECE6" stroke="#C96A4B" stroke-width="1.3"/>
+    <text x="476" y="150" font-size="10.2" font-weight="700" fill="#A8401E">LEVEL 3</text>
+    <text x="476" y="168" font-size="11.5" font-weight="700" fill="#8A3215">Bounded,</text>
+    <text x="476" y="183" font-size="11.5" font-weight="700" fill="#8A3215">Reversible</text>
+    <text x="476" y="198" font-size="11.5" font-weight="700" fill="#8A3215">Execution</text>
+    <text x="476" y="224" font-size="9.4" fill="#7D2B10">Spend &amp; blast caps;</text>
+    <text x="476" y="238" font-size="9.4" fill="#7D2B10">verified rollback;</text>
+    <text x="476" y="252" font-size="9.4" fill="#7D2B10">auto-freeze on breach</text>
+
+    <!-- L4 -->
+    <rect x="610" y="106" width="134" height="168" rx="6" fill="#A8401E" stroke="#8A3215" stroke-width="1.2"/>
+    <text x="622" y="126" font-size="10.2" font-weight="700" fill="#F7CFC1">LEVEL 4</text>
+    <text x="622" y="144" font-size="11.5" font-weight="700" fill="#FFFFFF">Manage One</text>
+    <text x="622" y="159" font-size="11.5" font-weight="700" fill="#FFFFFF">Outcome</text>
+    <text x="622" y="174" font-size="11.5" font-weight="700" fill="#FFFFFF">Within Limits</text>
+    <text x="622" y="204" font-size="9.4" fill="#FFF4F0">Continuous external</text>
+    <text x="622" y="218" font-size="9.4" fill="#FFF4F0">verification, audit</text>
+    <text x="622" y="232" font-size="9.4" fill="#FFF4F0">logs &amp; stop control</text>
+
+    <!-- L5 -->
+    <rect x="756" y="82" width="138" height="192" rx="6" fill="#1E3A5F" stroke="#142944" stroke-width="1.2"/>
+    <text x="768" y="102" font-size="10.2" font-weight="700" fill="#A9C4DC">LEVEL 5</text>
+    <text x="768" y="120" font-size="11.5" font-weight="700" fill="#FFFFFF">Coordinate</text>
+    <text x="768" y="135" font-size="11.5" font-weight="700" fill="#FFFFFF">Multiple</text>
+    <text x="768" y="150" font-size="11.5" font-weight="700" fill="#FFFFFF">Outcomes</text>
+    <text x="768" y="182" font-size="9.4" fill="#E8F0F7">Pre-set priority rules</text>
+    <text x="768" y="196" font-size="9.4" fill="#E8F0F7">owned by Outcome</text>
+    <text x="768" y="210" font-size="9.4" fill="#E8F0F7">Owners &amp; audited by</text>
+    <text x="768" y="224" font-size="9.4" fill="#E8F0F7">Independent Assurance</text>
+  </g>
+
+  <!-- Bottom note bar -->
+  <line x1="26" y1="292" x2="894" y2="292" stroke="#D8D2C7" stroke-width="1.1"/>
+  <text x="460" y="311" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="9.8" fill="#524E49">Operational permission scale proposed by the author (not a NIST scale); governed via NIST AI RMF 1.0 functions: Govern · Map · Measure · Manage</text>
+</svg>

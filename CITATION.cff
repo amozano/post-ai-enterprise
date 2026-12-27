@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you cite this monograph, please use the metadata below."
+title: "Designing the Post-AI Enterprise: What Factory Electrification Teaches Us About Rebuilding Organizations Around Persistent Obligations"
+date-released: "2026-12-27"
+url: "https://keyexchange.org/post-ai-enterprise/"
+repository-code: "https://github.com/amozano/post-ai-enterprise"
+license: "CC-BY-4.0"
+keywords:
+  - enterprise AI
+  - persistent obligations
+  - organizational design
+  - factory electrification
+  - productivity J-curve
+  - closed-loop control
+  - AI governance
+  - NIST AI RMF
+  - graduated autonomy
+  - enterprise architecture
+abstract: "An empirically grounded architecture and organizational economics monograph examining why most AI deployments bolt new tools onto legacy queues without moving firm-level outcomes, and how enterprises can rebuild around persistent obligations, deterministic policy boundaries, programmable capabilities, and independent external verification."
+authors:
+  - family-names: "Mozano"
+    given-names: "Ashton"
+    email: "ash@keyexchange.org"
+preferred-citation:
+  type: report
+  title: "Designing the Post-AI Enterprise: What Factory Electrification Teaches Us About Rebuilding Organizations Around Persistent Obligations"
+  authors:
+    - family-names: "Mozano"
+      given-names: "Ashton"
+      email: "ash@keyexchange.org"
+  year: 2026
+  month: 12
+  url: "https://keyexchange.org/post-ai-enterprise/"
+  notes: "December 2026 Architecture Monograph. Open Access (CC BY 4.0)."
