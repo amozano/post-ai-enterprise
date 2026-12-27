@@ -21,6 +21,7 @@ authors:
   - family-names: "Mozano"
     given-names: "Ashton"
     email: "ash@keyexchange.org"
+    orcid: "https://orcid.org/0009-0009-7801-019X"
 preferred-citation:
   type: report
   title: "Designing the Post-AI Enterprise: What Factory Electrification Teaches Us About Rebuilding Organizations Around Persistent Obligations"
@@ -28,6 +29,7 @@ preferred-citation:
     - family-names: "Mozano"
       given-names: "Ashton"
       email: "ash@keyexchange.org"
+      orcid: "https://orcid.org/0009-0009-7801-019X"
   year: 2026
   month: 12
   url: "https://keyexchange.org/post-ai-enterprise/"

@@ -762,6 +762,6 @@ The externally verified ability of an authorized employee to perform their role 
 ### License, Authorship, and AI-Assistance Disclosure
 
 - **License:** Copyright © 2026 Ashton Mozano. Released under Creative Commons Attribution 4.0 International (CC BY 4.0), [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/).
-- **Author Identity:** Ashton Mozano · Contact: [ash@keyexchange.org](mailto:ash@keyexchange.org)
+- **Author Identity:** Ashton Mozano · ORCID: [https://orcid.org/0009-0009-7801-019X](https://orcid.org/0009-0009-7801-019X) · Contact: [ash@keyexchange.org](mailto:ash@keyexchange.org)
 - **Independent Capacity:** The views expressed are strictly the author's own and do not represent any current or former employer.
 - **Generative AI Disclosure:** During the preparation of this monograph, the author used large language models (Gemini, GPT, and Claude) for structural editing, adversarial review, and drafting assistance across manuscript revisions. After using these tools, the author reviewed, verified every primary reference, edited, and finalized the text, and takes full responsibility for all claims and content.
