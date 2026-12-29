@@ -7,9 +7,10 @@
 [![Format](https://img.shields.io/badge/Format-Open%20Access%20Monograph-2e6f40.svg)](https://keyexchange.org/post-ai-enterprise/designing-the-post-ai-enterprise.pdf)
 
 - **Author:** Ashton Mozano (`ash@keyexchange.org`)
+- **ORCID iD:** [https://orcid.org/0009-0009-7801-019X](https://orcid.org/0009-0009-7801-019X)
 - **Canonical Web Edition:** [https://keyexchange.org/post-ai-enterprise/](https://keyexchange.org/post-ai-enterprise/)
 - **Print PDF Edition:** [designing-the-post-ai-enterprise.pdf](https://keyexchange.org/post-ai-enterprise/designing-the-post-ai-enterprise.pdf)
-- **Publication Date:** December 27, 2026
+- **Publication Date:** December 28, 2026
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 
 ---
@@ -22,7 +23,7 @@ That last question matters more than how fast the supplier can answer an email. 
 
 This concrete test frames the real design problem of enterprise AI: **How close to dispatch can an organization accept a change and still deliver the right outcome on time, at the agreed cost, without breaking another promise?**
 
-Most enterprises are not yet organized around that question. In a U.S. Census Bureau working paper revised in October 2026 covering more than 117,000 employer firms, **64% of U.S. businesses using AI reported none of the organizational adjustments listed in the survey**; roughly 15% reported developing new workflows, and only about 10% reported any human task replacement. Linked survey and administrative records in Denmark (revised March 2026) tell a parallel story: Rapid workplace uptake and new oversight duties, yet earnings and recorded hours moved by less than 2% across the first two years of generative AI adoption. Meanwhile, METR's *Time Horizon 1.1* data (updated September 2026) show frontier 50%-reliability task horizons reaching **5.7–17.4 hours** even as demanding 80% reliability cuts those horizons **4× to 10×** (to 0.9–3.1 hours), and Apache 2.0 open-weight models like Alibaba's December 2026 **Qwen4-35B-A3B** (35B total, 3B active, native 1M-token context) now run **self-hosted on commodity local hardware**.
+Most enterprises are not yet organized around that question. In a U.S. Census Bureau working paper revised in October 2026 covering more than 117,000 employer firms, **64% of U.S. businesses using AI reported none of the organizational adjustments listed in the survey**; roughly 15% reported developing new workflows, and only about 10% reported any human task replacement. Linked survey and administrative records covering workers and workplaces in exposed occupations in Denmark (revised March 2026) tell a parallel story: Rapid workplace uptake and new oversight duties, yet estimated effects on earnings and recorded hours were bounded within 2% in magnitude across the first two years of generative AI adoption. Meanwhile, on METR's *Time Horizon 1.1* software benchmark (last model addition May 8, 2026; maintenance freeze noted September 8, 2026), three early-2026 production models reached a predicted 50% success rate on tasks taking human experts **5.7–12.0 hours**, while demanding 80% predicted success cuts those human-expert task-difficulty horizons **roughly 4× to 10×** (to **0.9–1.5 hours**)—and openly licensed models such as Alibaba's Apache 2.0 **Qwen4-35B-A3B** (35B language-model parameters with 3B active, plus 20B n-gram embeddings and 2B MTP, ~57B total checkpoint parameters; native 1M-token context) can be deployed on organization-controlled infrastructure subject to hardware, workload, and end-to-end data-flow verification.
 
 Against that empirical baseline, this monograph advances three arguments:
 
@@ -46,7 +47,7 @@ Against that empirical baseline, this monograph advances three arguments:
 
 | Path | Description |
 |---|---|
-| `designing-the-post-ai-enterprise.pdf` | Complete print-ready US Letter monograph with outline bookmarks, 13 sections, 5 embedded vector diagrams, 14 tables, 24 glossary terms, 30 verified references, and open-license/AI-assistance colophon. |
+| `designing-the-post-ai-enterprise.pdf` | Complete print-ready US Letter monograph with outline bookmarks, 13 sections, 5 embedded vector diagrams, 14 tables, 24 glossary terms, 30 references, and open-license/AI-assistance colophon. |
 | `designing-the-post-ai-enterprise.md` | Full canonical Markdown source text of the monograph. |
 | `assets/diagrams/fig1-textile-evolution.svg` | Figure 1: Four stages of factory power distribution mapped to enterprise operating models. |
 | `assets/diagrams/fig2-decision-loop.svg` | Figure 2: Linear request pipelines contrasted with a six-step closed-loop reconciliation cycle. |
@@ -75,7 +76,7 @@ Against that empirical baseline, this monograph advances three arguments:
   month       = dec,
   type        = {Architecture Monograph},
   url         = {https://keyexchange.org/post-ai-enterprise/},
-  note        = {Open Access (CC BY 4.0). Contact: ash@keyexchange.org}
+  note        = {Open Access (CC BY 4.0). ORCID: 0009-0009-7801-019X. Contact: ash@keyexchange.org}
 }
 ```
 
@@ -85,4 +86,4 @@ Against that empirical baseline, this monograph advances three arguments:
 
 - **License:** Copyright © 2026 Ashton Mozano. Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share, quote, and adapt this work with attribution.
 - **Independent Capacity:** The views expressed in this monograph are strictly the author's own and do not represent any current or former employer.
-- **Generative AI Disclosure:** During the preparation of this monograph, the author used large language models (Gemini, GPT, and Claude) for structural editing, adversarial review, and drafting assistance. After using these tools, the author reviewed, verified every primary reference, edited, and finalized the text, and takes full responsibility for all claims and content.
+- **Generative AI Disclosure:** During the preparation of this monograph, the author used large language models (Gemini, GPT, and Claude) for structural editing, adversarial review, and drafting assistance. After using these tools, the author reviewed, edited, and finalized the text, audited the bibliography and cited figures against accessible primary texts, datasets, and publisher records, and takes full responsibility for all claims and content.
